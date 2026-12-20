@@ -126,7 +126,7 @@ h1 span, .intro p span { white-space: nowrap; }
   background: var(--card);
 }
 .actions .primary { background: var(--accent); color: var(--accent-text); border-color: transparent; }
-.primary svg { width: 17px; height: 17px; fill: currentColor; stroke: none; }
+#watch svg { width: 17px; height: 17px; fill: currentColor; stroke: none; }
 
 /* The static first image is also the fallback when JS or scroll motion is disabled. */
 .tour {
