@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-labelledby="title">
+  <title id="title">Pura Agent 在文献库中整理分类、添加标签并核对元数据</title>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2=".94" y2="1">
+      <stop stop-color="#f5e6ce"/><stop offset=".48" stop-color="#faecd4"/><stop offset="1" stop-color="#ecd3ad"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".28" cy=".08" r=".79">
+      <stop stop-color="white" stop-opacity=".62"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paper" x2=".45" y2="1">
+      <stop stop-color="#fffefb"/><stop offset=".82" stop-color="#fffaf1"/><stop offset="1" stop-color="#fbf4e7"/>
+    </linearGradient>
+    <filter id="lift" x="-40%" y="-60%" width="190%" height="240%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#63320e" flood-opacity=".10"/>
+      <feDropShadow dx="4" dy="15" stdDeviation="15" flood-color="#694018" flood-opacity=".17"/>
+    </filter>
+    <filter id="edgeShadow" x="-40%" y="-60%" width="190%" height="240%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.2" flood-color="#63320e" flood-opacity=".11"/>
+      <feDropShadow dx="1" dy="5" stdDeviation="6" flood-color="#63320e" flood-opacity=".12"/>
+    </filter>
+    <g id="pura">
+      <linearGradient id="return" x1="15" y1="50" x2="52" y2="22" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#c28b5e"/>
+            <stop offset=".52" stop-color="#844928"/>
+            <stop offset="1" stop-color="#502f23"/>
+          </linearGradient>
+          <linearGradient id="ribbon" x1="12" y1="14" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#f4d39a"/>
+            <stop offset=".46" stop-color="#d79a52"/>
+            <stop offset="1" stop-color="#a65e2d"/>
+          </linearGradient>
+          <linearGradient id="edge" x1="13" y1="16" x2="52" y2="31" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#fffbe7" stop-opacity=".85"/>
+            <stop offset="1" stop-color="#fffbe7" stop-opacity="0"/>
+          </linearGradient>
+
+        <path fill="url(#return)" d="M44.8 9.9C56.7 16.1 61.7 29.6 56.1 42.1 50.7 54.2 36.5 60.6 24 56.1 15.5 53.1 9.7 46.7 7.2 39.5c4.9 5.8 12.9 8.6 20.4 7.3 8 2.1 16.6-1.8 20.1-9.4 3.3-7.2 1-14.3-3.9-18.5-2-2.7-1.3-6.7 1-9Z"/>
+        <path fill="url(#ribbon)" d="M7.2 39.5C3.6 30.1 7.3 18.8 16.4 12.2 24.7 6.2 35.6 5.2 44.8 9.9c10 5 13.9 15.5 6.1 25.2.5-7.2-2.4-12.2-7.1-16.2-6.2-4.8-14.7-5.3-21.3-.5-5.7 4.1-8.3 11-5.9 16.7 2 4.6 6.2 5.9 10.7 4.3C35.5 36.6 42 31.5 46 26c-.8 8.6-8.2 17.2-16.5 20.4-9.1 3.6-18.9 1.5-22.3-6.9Z"/>
+        <path d="M9.7 29.2c1.3-6.5 4.7-11.8 10-15.2 7.4-4.7 16.4-4.9 23.2-1.7 4.1 1.9 6.9 4.7 8.7 8.6" fill="none" stroke="url(#edge)" stroke-width="1.15" stroke-linecap="round"/>
+    </g>
+    <linearGradient id="folder" x2=".2" y2="1">
+      <stop stop-color="#f8cc82"/><stop offset="1" stop-color="#dc964b"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#backdrop)"/>
+  <rect width="640" height="480" fill="url(#light)"/>
+  <g font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" fill="#483224" stroke-linecap="round" stroke-linejoin="round">
+    <!-- A manila folder with three loose papers. -->
+    <g transform="rotate(-8 256 270)" filter="url(#lift)">
+      <path fill="#b97136" d="M70 120Q70 101 90 101H195Q202 101 209 108L228 128H442Q462 128 462 148V370Q462 391 441 391H90Q70 391 70 370Z"/>
+      <path d="M90 105h104q8 0 14 7l16 17" stroke="#efbe81" stroke-width="3" fill="none"/>
+      <g filter="url(#edgeShadow)" transform="rotate(9 240 254)">
+        <rect x="108" y="85" width="252" height="275" rx="8" fill="#cad2bd"/>
+        <rect x="120" y="67" width="252" height="275" rx="8" fill="#fcf3df"/>
+        <path d="M149 99h80M149 118h153M149 137h139" fill="none" stroke="#dfd6c7" stroke-width="6"/>
+      </g>
+      <g transform="rotate(-2 218 231)" filter="url(#edgeShadow)">
+        <rect x="83" y="149" width="323" height="204" rx="8" fill="url(#paper)"/>
+        <path d="M114 172h18l10 10v25h-28zM132 172v10h10m-20 8h11m-11 8h7" fill="none" stroke="#9c5934" stroke-width="3.2"/>
+        <path d="M165 184h92M165 199h129" fill="none" stroke="#cdbfaa" stroke-width="6"/>
+      </g>
+      <path fill="url(#folder)" d="M58 225Q57 211 74 211H455Q470 211 469 226L461 375Q460 391 443 391H88Q71 391 70 374Z"/>
+      <path d="M61 223q0-10 14-10h374" stroke="#ffdfa6" fill="none" stroke-width="3"/>
+      <rect x="96" y="258" width="130" height="61" rx="7" fill="#fff0c9" stroke="#cd8f4f" stroke-width="1.5"/>
+      <text x="161" y="299" fill="#794422" font-size="28" text-anchor="middle" font-weight="600">文献库</text>
+      <path d="M91 374h343" stroke="#ad662d" opacity=".25" stroke-width="2"/>
+    </g>
+    <!-- The task list is separate from the physical archive. -->
+    <g transform="translate(263 95)" filter="url(#lift)">
+      <rect x="0" y="0" width="317" height="287" rx="25" fill="url(#paper)" stroke="#fffef8" stroke-width="2"/>
+      <use href="#pura" transform="translate(24 20) scale(0.859375)"/>
+      <text x="94" y="60" fill="#6e3e25" font-size="41" font-family="Georgia, 'Times New Roman', serif" font-weight="bold">Agent</text>
+      <path d="M27 91h262" stroke="#e9e1d4" stroke-width="2"/>
+      <g transform="translate(50 130) scale(1.13)"><circle r="16" fill="#dfebd7"/><path d="M-7 0l5 5L8-6" stroke="#507145" stroke-width="3.6" fill="none"/></g>
+      <text x="91" y="141" fill="#4c3828" font-size="30">整理分类</text>
+      <g transform="translate(50 187) scale(1.13)"><circle r="16" fill="#dfebd7"/><path d="M-7 0l5 5L8-6" stroke="#507145" stroke-width="3.6" fill="none"/></g>
+      <text x="91" y="198" fill="#4c3828" font-size="30">添加标签</text>
+      <circle cx="50" cy="244" r="16" fill="none" stroke="#f0d7b3" stroke-width="4.5"/>
+      <path d="M50 228a16 16 0 0 1 14 24" stroke="#af632c" stroke-width="4.5" fill="none"/>
+      <text x="91" y="255" fill="#4c3828" font-size="30">核对元数据</text>
+    </g>
+  </g>
+</svg>

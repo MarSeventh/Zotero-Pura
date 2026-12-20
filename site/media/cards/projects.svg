@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-labelledby="title">
+  <title id="title">在同一个课题下归集多段会话，搜索对话记录</title>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2=".94" y2="1">
+      <stop stop-color="#e2ded0"/><stop offset=".48" stop-color="#f7ecde"/><stop offset="1" stop-color="#e3d0b8"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".28" cy=".08" r=".79">
+      <stop stop-color="white" stop-opacity=".62"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paper" x2=".45" y2="1">
+      <stop stop-color="#fffefb"/><stop offset=".82" stop-color="#fffaf1"/><stop offset="1" stop-color="#fbf4e7"/>
+    </linearGradient>
+    <filter id="lift" x="-40%" y="-60%" width="190%" height="240%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#63320e" flood-opacity=".10"/>
+      <feDropShadow dx="4" dy="15" stdDeviation="15" flood-color="#694018" flood-opacity=".17"/>
+    </filter>
+    <filter id="edgeShadow" x="-40%" y="-60%" width="190%" height="240%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.2" flood-color="#63320e" flood-opacity=".11"/>
+      <feDropShadow dx="1" dy="5" stdDeviation="6" flood-color="#63320e" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#backdrop)"/>
+  <rect width="640" height="480" fill="url(#light)"/>
+  <g font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" fill="#483224" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Project dividers and a thread of related conversations. -->
+    <g transform="translate(73 82) rotate(-5 245 160)" filter="url(#lift)">
+      <path d="M0 42V5Q0-12 18-12h132q12 0 20 11l20 26h262q16 0 16 16v223q0 17-16 17H18Q0 281 0 264Z" fill="#acba9e"/>
+      <path d="M181 41V14q0-15 16-15h120q10 0 17 8l18 21h112q14 0 14 14v238H181Z" fill="#dfb06e"/>
+      <path d="M350 55V24q0-15 15-15h83q12 0 21 11l22 23v223H350Z" fill="#c27b57"/>
+    </g>
+    <g transform="translate(82 119)" filter="url(#lift)">
+      <rect x="0" y="0" width="468" height="292" rx="22" fill="url(#paper)" stroke="#fffdf6" stroke-width="2"/>
+      <path d="M33 42q0-5 5-5h13l9 9h17q6 0 6 5v24H33Z" fill="#f5dcad" stroke="#90572b" stroke-width="3.5"/>
+      <text x="107" y="70" fill="#5c3c27" font-size="35" font-weight="600">城市研究</text>
+      <path d="M52 105v126q0 11 13 11h25M52 141h38" fill="none" stroke="#d7bfa3" stroke-width="3"/>
+      <rect x="101" y="107" width="332" height="70" rx="13" fill="#f5e7cd"/>
+      <g stroke="#9b693f" stroke-width="3.1" fill="none">
+        <path d="M129 127h31v25h-15l-11 8v-8h-5ZM129 228h31v25h-15l-11 8v-8h-5Z"/>
+      </g>
+      <text x="183" y="153" fill="#4c3828" font-size="29">交通模式分析</text>
+      <text x="183" y="254" fill="#4c3828" font-size="29">文献综述</text>
+    </g>
+    <g transform="translate(331 63)" filter="url(#lift)">
+      <rect x="0" y="0" width="259" height="82" rx="41" fill="url(#paper)" stroke="white" stroke-width="2"/>
+      <g stroke="#955627" fill="none" stroke-width="4">
+        <circle cx="43" cy="37" r="15"/><path d="M55 49l11 11"/>
+      </g>
+      <text x="82" y="52" fill="#745342" font-size="31">搜索对话</text>
+    </g>
+  </g>
+</svg>

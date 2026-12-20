@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-labelledby="title">
+  <title id="title">三份文献中的研究方法与主要发现，按相同维度对照</title>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2=".94" y2="1">
+      <stop stop-color="#dee3d1"/><stop offset=".48" stop-color="#edf1de"/><stop offset="1" stop-color="#cbd6bc"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".28" cy=".08" r=".79">
+      <stop stop-color="white" stop-opacity=".62"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paper" x2=".45" y2="1">
+      <stop stop-color="#fffefb"/><stop offset=".82" stop-color="#fffaf1"/><stop offset="1" stop-color="#fbf4e7"/>
+    </linearGradient>
+    <filter id="lift" x="-40%" y="-60%" width="190%" height="240%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#63320e" flood-opacity=".10"/>
+      <feDropShadow dx="4" dy="15" stdDeviation="15" flood-color="#694018" flood-opacity=".17"/>
+    </filter>
+    <filter id="edgeShadow" x="-40%" y="-60%" width="190%" height="240%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.2" flood-color="#63320e" flood-opacity=".11"/>
+      <feDropShadow dx="1" dy="5" stdDeviation="6" flood-color="#63320e" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#backdrop)"/>
+  <rect width="640" height="480" fill="url(#light)"/>
+  <g font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" fill="#483224" stroke-linecap="round" stroke-linejoin="round">
+    <g filter="url(#lift)">
+      <g transform="translate(88 68) rotate(-9 73 146)">
+        <rect x="0" y="0" width="146" height="219" rx="8" fill="url(#paper)"/>
+        <text x="18" y="44" fill="#a85936" font-size="35" font-family="Georgia, 'Times New Roman', serif" font-style="italic">A</text>
+        <path d="M61 27h63M61 39h49" fill="none" stroke="#cec6b5" stroke-width="5"/>
+        <g transform="translate(19 76)" fill="#a85936" stroke="#a85936"><path d="M6 46l23-23 21 10L79 5l23 11" fill="none" stroke-width="4.5"/></g>
+        <path d="M21 147h101M21 163h89" fill="none" stroke="#ded7c8" stroke-width="5"/>
+      </g>
+      <g transform="translate(247 45) rotate(0 73 146)">
+        <rect x="0" y="0" width="146" height="219" rx="8" fill="url(#paper)"/>
+        <text x="18" y="44" fill="#547364" font-size="35" font-family="Georgia, 'Times New Roman', serif" font-style="italic">B</text>
+        <path d="M61 27h63M61 39h49" fill="none" stroke="#cec6b5" stroke-width="5"/>
+        <g transform="translate(19 76)" fill="#547364" stroke="#547364"><path d="M10 45V34m28 11V17m28 28V27m28 18V6" fill="none" stroke-width="14" stroke-linecap="butt"/></g>
+        <path d="M21 147h101M21 163h89" fill="none" stroke="#ded7c8" stroke-width="5"/>
+      </g>
+      <g transform="translate(406 68) rotate(9 73 146)">
+        <rect x="0" y="0" width="146" height="219" rx="8" fill="url(#paper)"/>
+        <text x="18" y="44" fill="#a27b32" font-size="35" font-family="Georgia, 'Times New Roman', serif" font-style="italic">C</text>
+        <path d="M61 27h63M61 39h49" fill="none" stroke="#cec6b5" stroke-width="5"/>
+        <g transform="translate(19 76)" fill="#a27b32" stroke="#a27b32"><g><circle cx="12" cy="40" r="5"/><circle cx="34" cy="27" r="5"/><circle cx="51" cy="32" r="5"/><circle cx="64" cy="12" r="5"/><circle cx="79" cy="21" r="5"/><circle cx="97" cy="5" r="5"/></g></g>
+        <path d="M21 147h101M21 163h89" fill="none" stroke="#ded7c8" stroke-width="5"/>
+      </g>
+    </g>
+    <g transform="translate(58 204)" filter="url(#lift)">
+      <rect x="0" y="0" width="524" height="216" rx="19" fill="url(#paper)" stroke="#fdfdf4" stroke-width="2"/>
+      <text x="31" y="55" fill="#726451" font-size="28">文献</text>
+      <text x="142" y="55" fill="#726451" font-size="28">研究方法</text>
+      <text x="343" y="55" fill="#726451" font-size="28">主要发现</text>
+      <path d="M18 73h488M110 19v181m201-181v181" stroke="#e5e0d2" stroke-width="2" fill="none"/>
+      <g transform="translate(0 103)">
+        <text x="50" y="9" fill="#a85936" font-size="30" font-family="Georgia, 'Times New Roman', serif" font-style="italic">A</text>
+        <path d="M146 0h116" fill="none" stroke="#a85936" stroke-width="8"/>
+        <path d="M347 0h89" fill="none" stroke="#a85936" stroke-width="8"/>
+      </g>
+      <g transform="translate(0 142)">
+        <text x="50" y="9" fill="#547364" font-size="30" font-family="Georgia, 'Times New Roman', serif" font-style="italic">B</text>
+        <path d="M146 0h87" fill="none" stroke="#547364" stroke-width="8"/>
+        <path d="M347 0h128" fill="none" stroke="#547364" stroke-width="8"/>
+      </g>
+      <g transform="translate(0 181)">
+        <text x="50" y="9" fill="#a27b32" font-size="30" font-family="Georgia, 'Times New Roman', serif" font-style="italic">C</text>
+        <path d="M146 0h130" fill="none" stroke="#a27b32" stroke-width="8"/>
+        <path d="M347 0h102" fill="none" stroke="#a27b32" stroke-width="8"/>
+      </g>
+    </g>
+  </g>
+</svg>
