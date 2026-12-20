@@ -8,7 +8,7 @@
   <p>
     <a href="https://pura.sanyue.de/">官网</a> ·
     <a href="https://pura.sanyue.de/#demo">观看实机演示</a> ·
-    <a href="https://github.com/MarSeventh/Zotero-Pura/releases/download/v1.0.0/pura-1.0.0.xpi">下载 Pura 1.0.0</a> ·
+    <a href="https://github.com/MarSeventh/Zotero-Pura/releases/latest">下载最新版</a> ·
     <a href="https://github.com/MarSeventh/Zotero-Pura/issues">反馈</a>
   </p>
   <a href="https://pura.sanyue.de/#demo">
@@ -75,8 +75,8 @@ Pura 把阅读、比较与写作放进 Zotero 的同一个工作空间。从一�
 
 ## 获取 Pura
 
-[下载 Pura 1.0.0](https://github.com/MarSeventh/Zotero-Pura/releases/download/v1.0.0/pura-1.0.0.xpi) · [发行说明](https://github.com/MarSeventh/Zotero-Pura/releases/tag/v1.0.0)
+打开[最新发布页](https://github.com/MarSeventh/Zotero-Pura/releases/latest)，在 Assets 中下载 `.xpi` 安装包。
 
-在 Zotero 中打开「工具 → 插件」，点击齿轮，选择「从文件安装插件」，再选中下载的 `pura-1.0.0.xpi`。
+在 Zotero 中打开「工具 → 插件」，点击齿轮，选择「从文件安装插件」，再选中下载的文件。
 
 普通 API 对话和单篇 PDF 问答可以免费使用。网页对话、Agent 和多篇 PDF 分析等功能需要 Pura Pro。[了解功能与模型要求](https://pura.sanyue.de/#faq)
