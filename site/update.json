@@ -1,7 +1,19 @@
 {
   "addons": {
     "pura@sanyueqi": {
-      "updates": []
+      "updates": [
+        {
+          "version": "1.0.0",
+          "update_link": "https://github.com/MarSeventh/Zotero-Pura/releases/download/v1.0.0/pura-1.0.0.xpi",
+          "update_hash": "sha256:c7b84f0a641e1a00bd0e5181296f08b621f0821f4156e47127579e17844fd020",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "7.0",
+              "strict_max_version": "10.*"
+            }
+          }
+        }
+      ]
     }
   }
 }
