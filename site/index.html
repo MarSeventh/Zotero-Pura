@@ -16,6 +16,7 @@
       <div id="sections">
         <a href="#features">核心功能</a>
         <a href="#workspace">工作界面</a>
+        <a href="#personalization">个性化</a>
         <a href="#faq">常见问题</a>
         <a href="https://github.com/MarSeventh/Zotero-Pura/issues">反馈</a>
       </div>
@@ -171,6 +172,24 @@
       </article>
     </section>
 
+    <section class="content" id="personalization" aria-labelledby="personalization-title">
+      <h2 id="personalization-title">让阅读有自己的颜色</h2>
+      <p>在浅色与深色之间切换，自由搭配主题色和背景色。用 Pura Pro 把喜欢的照片或插画设为壁纸，让画面淡入文字背后。</p>
+      <div class="theme-deck">
+        <img src="./media/themes/forest.webp" alt="松绿 · 山湖" width="752" height="1626" loading="lazy"
+          data-sample="#86b497" style="--position: -2; --depth: 2">
+        <img src="./media/themes/road.webp" alt="墨蓝 · 跑车" width="752" height="1626" loading="lazy"
+          data-sample="#334057" style="--position: -1; --depth: 1">
+        <img src="./media/themes/dusk.webp" alt="暮紫 · 星月" width="752" height="1626" loading="lazy"
+          data-sample="#b9a2dc" style="--position: 0; --depth: 0">
+        <img src="./media/themes/bunny.webp" alt="杏橙 · 小兔" width="752" height="1626" loading="lazy"
+          data-sample="#f3bd78" style="--position: 1; --depth: 1">
+        <img src="./media/themes/flower.webp" alt="蔷薇粉 · 人像" width="752" height="1626" loading="lazy"
+          data-sample="#ec9eb4" style="--position: 2; --depth: 2">
+      </div>
+      <div class="theme-swatches" role="group" aria-label="预览配色与壁纸" hidden></div>
+    </section>
+
     <section class="content" id="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">常见问题</h2>
       <div>
@@ -184,7 +203,7 @@
         </article>
         <article>
           <h3>哪些功能需要 Pro？</h3>
-          <p>普通 API 对话和单篇 PDF 问答可以免费使用。网页对话、Agent、多篇 PDF 分析、大纲生成、智能批注等功能需要 Pura Pro。</p>
+          <p>普通 API 对话和单篇 PDF 问答可以免费使用。网页对话、Agent、多篇 PDF 分析、大纲生成、智能批注和图片壁纸等功能需要 Pura Pro。</p>
         </article>
         <article>
           <h3>Agent 修改文献前会询问吗？</h3>
@@ -207,7 +226,7 @@
       </button>
     </form>
     <video controls playsinline muted preload="none" width="1920" height="1200" poster="./media/pura-poster.jpg"
-      aria-label="文献问答、多篇对比与 Agent 整理文献的实机演示">
+      aria-label="文献问答、多篇对比、Agent 整理文献与个性化的实机演示">
       <source src="./media/pura-demo.mp4" type="video/mp4">
       <a href="./media/pura-demo.mp4">打开演示视频</a>
     </video>
@@ -215,6 +234,7 @@
       <button type="button" data-start="0">文献问答与引用</button>
       <button type="button" data-start="8">多文献联合分析</button>
       <button type="button" data-start="16">Agent 整理文献</button>
+      <button type="button" data-start="24">个性化</button>
     </nav>
   </dialog>
 </body>

@@ -143,6 +143,35 @@ reducedMotion.addEventListener('change', measure);
 shortViewport.addEventListener('change', measure);
 document.fonts.ready.then(measure);
 
+const deck = document.querySelector('.theme-deck');
+const swatches = document.querySelector('.theme-swatches');
+const panels = Array.from(deck.querySelectorAll('img'));
+
+function centerTheme(index) {
+  const middle = Math.floor(panels.length / 2);
+  panels.forEach((panel, i) => {
+    const position = (i - index + middle + panels.length) % panels.length - middle;
+    panel.style.setProperty('--position', position);
+    panel.style.setProperty('--depth', Math.abs(position));
+    panel.toggleAttribute('data-current', i === index);
+    swatches.children[i].setAttribute('aria-pressed', String(i === index));
+  });
+}
+
+panels.forEach((panel, index) => {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.title = panel.alt;
+  button.setAttribute('aria-label', panel.alt);
+  button.style.setProperty('--sample', panel.dataset.sample);
+  button.addEventListener('click', () => centerTheme(index));
+  panel.addEventListener('click', () => centerTheme(index));
+  swatches.append(button);
+});
+centerTheme(Math.floor(panels.length / 2));
+swatches.hidden = false;
+deck.classList.add('interactive');
+
 // Native video controls keep scrubbing, volume and fullscreen available.
 const watch = document.querySelector('#watch');
 const dialog = document.querySelector('#demo');

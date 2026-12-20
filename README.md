@@ -14,7 +14,7 @@
   <a href="https://pura.sanyue.de/#demo">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="./site/media/views/reading.webp">
-      <img src="./docs/images/hero.webp" width="900" alt="观看 Pura 实机演示，了解文献问答、跨文献分析和 Agent 整理">
+      <img src="./docs/images/hero.webp" width="900" alt="观看 Pura 实机演示，了解文献问答、跨文献分析、Agent 整理和个性化">
     </picture>
   </a>
   <p><sub>原文与回答并排阅读，跟随引用回到论文中的证据。</sub></p>
@@ -66,6 +66,12 @@ Pura 把阅读、比较与写作放进 Zotero 的同一个工作空间。从一�
     </td>
   </tr>
 </table>
+
+## 让阅读有自己的颜色
+
+在浅色与深色之间切换，自由搭配主题色和背景色。用 Pura Pro 把喜欢的照片或插画设为壁纸，让画面淡入文字背后。
+
+[![五种 Pura 配色与壁纸，从山湖、跑车到星月插画、小兔和人像](./docs/images/personalization.webp)](https://pura.sanyue.de/#personalization)
 
 ## 获取 Pura
 
