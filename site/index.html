@@ -4,133 +4,218 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pura for Zotero · Make Zotero Great Again!</title>
-  <meta name="description" content="Pura 将全局 Agent、PDF 对话、多文献分析和笔记写作带进 Zotero。用你熟悉的网页或 API 模型，读懂论文，整理研究。">
+  <meta name="description" content="在 Zotero 里读论文、核对引用、比较多篇研究，用 Agent 整理文献库和笔记。支持 API 模型和网页对话。">
   <link rel="icon" href="./pura.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./site.css">
   <script src="./site.js" defer></script>
 </head>
 <body id="top">
   <header>
-    <nav class="wrap" aria-label="主导航">
-      <a class="brand" href="#top" aria-label="Pura 首页">
-        <img src="./pura.svg" width="38" height="38" alt="">
-        Pura <span>for Zotero</span>
-      </a>
-      <a href="#faq">常见问题</a>
-      <a href="https://github.com/MarSeventh/Zotero-Pura/issues">反馈</a>
-      <a href="https://github.com/MarSeventh/Zotero-Pura" lang="en">GitHub
-        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M5 5H15V15"/></svg>
-      </a>
+    <nav aria-label="主导航">
+      <a class="brand" href="#top"><img src="./pura.svg" width="34" height="34" alt="">Pura</a>
+      <div id="sections">
+        <a href="#features">核心功能</a>
+        <a href="#workspace">工作界面</a>
+        <a href="#faq">常见问题</a>
+        <a href="https://github.com/MarSeventh/Zotero-Pura/issues">反馈</a>
+      </div>
+      <div class="utilities">
+        <button id="theme" type="button" aria-label="切换到深色模式" title="切换到深色模式" hidden>
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13.4A9 9 0 0 1 10.6 3a9.1 9.1 0 1 0 10.4 10.4Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg>
+        </button>
+        <a class="github" href="https://github.com/MarSeventh/Zotero-Pura">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21v-3.5c0-1 .3-1.5.8-2-4.2-.6-6-2.4-6-6.1 0-1.5.5-2.6 1.4-3.5-.2-1.2-.2-2.4.3-3.5C7 2.4 8.3 3 9.3 3.8c1.7-.4 3.7-.4 5.4 0C16 3 17.3 2.4 18.5 2.4c.5 1.1.5 2.3.3 3.5.9.9 1.4 2 1.4 3.5 0 3.7-1.8 5.5-6 6.1.5.5.8 1 .8 2V21M9 19c-5 1.3-4.2-2.4-6.5-2.8"/></svg>
+          GitHub
+        </a>
+        <button id="menu" type="button" aria-controls="sections" aria-expanded="false" aria-label="导航菜单" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+      </div>
     </nav>
   </header>
 
   <main>
-    <section class="hero" aria-labelledby="intro">
-      <div class="wrap">
-        <h1 id="intro" lang="en">Make Zotero <em>Great Again!</em></h1>
-        <p>用 Agent 的视角和现代化的设计语言，<span>重塑你的 Zotero。</span></p>
-        <div class="actions">
-          <a class="primary" href="#demo">
-            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3.8a.8.8 0 0 1 1.2-.7L17 9.3a.8.8 0 0 1 0 1.4L6.2 16.9a.8.8 0 0 1-1.2-.7Z"/></svg>
-            观看演示
-          </a>
-          <a href="#features">探索功能
-            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"/></svg>
-          </a>
+    <section class="intro" aria-labelledby="headline">
+      <a class="release" href="https://github.com/MarSeventh/Zotero-Pura/releases">
+        Pura for Zotero · 首个公开版本筹备中
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 17 10-10M7 7h10v10"/></svg>
+      </a>
+      <h1 id="headline" lang="en">Make Zotero <span>Great Again!</span></h1>
+      <p>用 Agent 的视角和现代化的设计语言，<span>重塑你的 Zotero。</span></p>
+      <div class="actions">
+        <a href="#features">探索功能</a>
+        <a class="primary" href="./media/pura-demo.mp4" id="watch">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.9l12 7.5a1 1 0 0 1 0 1.8l-12 7.5a1 1 0 0 1-1.5-.9Z"/></svg>
+          观看演示
+        </a>
+      </div>
+    </section>
+
+    <section class="tour" aria-label="Pura 实机展示">
+      <div class="stage">
+        <div class="frame">
+          <div class="screen">
+            <img src="./media/views/reading-dark.webp" width="2240" height="1400" fetchpriority="high" alt="深色模式下的 Zotero 阅读器和 Pura 对话">
+            <img src="./media/views/reading.webp" width="2240" height="1400" alt="论文和引用原文的回答并排显示">
+            <img src="./media/views/outline.webp" width="2240" height="1400" alt="右侧大纲与 PDF 同屏">
+            <img src="./media/views/comparison.webp" width="2240" height="1400" alt="多篇文献的对比结果">
+            <img src="./media/views/agent.webp" width="2240" height="1400" alt="Agent 在 Zotero 中请求操作授权">
+            <img src="./media/views/projects.webp" width="2240" height="1400" alt="项目和会话历史">
+          </div>
         </div>
-        <figure id="demo" aria-label="Pura 产品演示">
-          <video controls muted loop playsinline preload="metadata" width="1600" height="900"
-            poster="./media/pura-poster.jpg" src="./media/pura-demo.mp4"
-            aria-label="Pura 无声演示，展示文献问答、多篇对比和 Agent 整理文献库">
-            <a href="./media/pura-demo.mp4">打开演示视频</a>
-          </video>
-          <figcaption hidden>
-            <button type="button" id="play" title="播放" aria-label="播放">
-              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 4 14 8-14 8Z"/></svg>
-              <svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
-            </button>
-            <div class="chapters" role="group" aria-label="选择演示片段">
-              <button type="button" data-start="0">文献问答</button>
-              <button type="button" data-start="7">多篇对比</button>
-              <button type="button" data-start="13.5">Agent 整理</button>
-            </div>
-            <button type="button" id="expand" title="全屏" aria-label="全屏">
-              <svg class="expand-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg>
-              <svg class="shrink-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h6V4m4 0v6h6m0 4h-6v6m-4 0v-6H4"/></svg>
-            </button>
-          </figcaption>
-        </figure>
+        <ol class="captions">
+          <li>
+            <strong>读到哪里，问到哪里</strong>
+            <span>把正在阅读的段落、公式或图表带进对话。</span>
+          </li>
+          <li>
+            <strong>明暗切换，原文和回答始终并排</strong>
+            <span>沿着回答中的页码回到论文，核对结论的依据。</span>
+          </li>
+          <li>
+            <strong>先看脉络，再读细节</strong>
+            <span>从大纲选中一节，直接读到它在原文中的位置。</span>
+          </li>
+          <li>
+            <strong>把几篇论文放在一起读</strong>
+            <span>对照各自的研究方法与发现，追溯每条证据的出处。</span>
+          </li>
+          <li>
+            <strong>把整理工作交给 Agent</strong>
+            <span>在实际写入前，核对这次操作涉及的文献和改动。</span>
+          </li>
+          <li>
+            <strong>换篇论文，接着聊</strong>
+            <span>按课题收纳会话，随时回到上一次讨论。</span>
+          </li>
+        </ol>
+        <div class="steps" role="group" aria-label="切换展示画面" hidden></div>
       </div>
     </section>
 
-    <section class="wrap features" id="features" aria-labelledby="features-title">
-      <h2 id="features-title">从文献管理到阅读与写作</h2>
-      <div class="grid">
+    <section class="content" id="features" aria-labelledby="feature-title">
+      <h2 id="feature-title">从文献管理到阅读与写作</h2>
+      <div class="features">
         <article>
-          <img src="./media/cards/agent.svg" alt="" loading="lazy" width="800" height="600">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="13" rx="4"/><path d="M12 7V3H8m1 10v2m6-2v2M1.5 12v3m21-3v3"/></svg>
           <h3>全局 Agent</h3>
-          <p>让 Agent 查阅文献、整理分类与标签、更新元数据。每段会话的操作权限由你决定。</p>
+          <p>用自然语言查阅文献、整理分类与标签、修改元数据，按会话决定操作权限。</p>
         </article>
         <article>
-          <img src="./media/cards/reading.svg" alt="" loading="lazy" width="800" height="600">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-4M14 2l5 5v3m-5-8v5h5M8 11h4m-4 4h2m10-2h-6l2-2m-2 2 2 2"/></svg>
           <h3>PDF 对话与引用</h3>
-          <p>围绕正文、公式和图表提问。沿着回答中的引用，回到论文对应的页面核对依据。</p>
+          <p>围绕正文、公式和图表提问。用关键词或语义检索定位段落，从回答跳回原文。</p>
         </article>
         <article>
-          <img src="./media/cards/comparison.svg" alt="" loading="lazy" width="800" height="600">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M4 6h5M4 11h5M4 16h3m8-10h4m-4 5h6m-6 5h5"/></svg>
           <h3>多文献联合分析</h3>
-          <p>把多篇论文、笔记和批注放进同一场对话。对照研究方法、数据与结论，看清共识与分歧。</p>
+          <p>把论文、笔记和批注放进同一场讨论，比较方法和结论，找出研究间的分歧。</p>
         </article>
         <article>
-          <img src="./media/cards/web.svg" alt="" loading="lazy" width="800" height="600">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></svg>
           <h3>网页联动与模型接入</h3>
-          <p>在 Zotero 内登录 ChatGPT、Gemini 或 DeepSeek，直接在 Pura 中对话。也可通过 API 接入云端或本地模型。</p>
+          <p>在 Zotero 内登录常用 AI 网站，也可以通过 API 接入云端或本地模型。</p>
         </article>
         <article>
-          <img src="./media/cards/outline.svg" alt="" loading="lazy" width="800" height="600">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h16M3 11h3m4 0h11M3 17h3m4 0h8M4 5v12"/></svg>
           <h3>智能大纲</h3>
-          <p>即使 PDF 没有书签，也能根据正文梳理章节层次。从大纲直接跳到想读的部分。</p>
+          <p>根据正文梳理章节层次。即使 PDF 没有书签，也能从大纲直达对应页面。</p>
         </article>
         <article>
-          <img src="./media/cards/annotations.svg" alt="" loading="lazy" width="800" height="600">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 10-11a2 2 0 0 1 3 0l1 1a2 2 0 0 1 0 3L9 18l-6 2 3-5ZM6 15l3 3m6-12 3 3m-5 11h8"/></svg>
           <h3>智能批注</h3>
-          <p>从原文中提取关键证据，说明其价值与局限。审阅后，将选中的内容写成 Zotero 高亮批注。</p>
+          <p>提取关键证据，说明它的价值与局限。审阅后，将选中的内容写成高亮批注。</p>
         </article>
         <article>
-          <img src="./media/cards/writing.svg" alt="" loading="lazy" width="800" height="600">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M10 9v12m4-8h3m-3 4h2"/></svg>
           <h3>画布与笔记</h3>
-          <p>在画布上编排问答与摘录，按模板批量生成阅读笔记。在 Zotero 笔记中继续改写、翻译和续写。</p>
+          <p>在画布上编排摘录和问答，按模板生成阅读笔记，在笔记编辑器里改写、翻译或续写。</p>
         </article>
         <article>
-          <img src="./media/cards/projects.svg" alt="" loading="lazy" width="800" height="600">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7V5a2 2 0 0 1 2-2h5l2.5 3H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2ZM2 10h20"/></svg>
           <h3>项目与会话</h3>
-          <p>按课题归集对话，切换论文时接着讨论。想探索不同方向，可以从已有会话另开分支。</p>
+          <p>按课题整理对话，跨文献保留讨论脉络。搜索过往记录，或从已有会话另开分支。</p>
         </article>
       </div>
     </section>
 
-    <section class="wrap faq" id="faq" aria-labelledby="faq-title">
+    <section class="content" id="workspace" aria-labelledby="workspace-title">
+      <h2 id="workspace-title">在 Zotero 里工作</h2>
+      <article>
+        <a class="frame" href="./media/views/annotations.webp">
+          <img src="./media/closeups/annotations.webp" alt="Pura 批注建议与论文原文" width="1440" height="900" loading="lazy">
+        </a>
+        <div>
+          <h3>让批注留在证据旁边</h3>
+          <p>一段话支持了什么结论，又有哪些限制？对照原文逐条审阅 Pura 的建议，编辑后写回 PDF。下次打开论文，你的判断就留在高亮旁边。</p>
+        </div>
+      </article>
+      <article>
+        <a class="frame" href="./media/views/writing.webp">
+          <img src="./media/closeups/writing.webp" alt="Pura 画布中的阅读卡片" width="1440" height="900" loading="lazy">
+        </a>
+        <div>
+          <h3>把零散摘录写成笔记</h3>
+          <p>摘下值得保留的片段，把它们和问答一起放到画布上。按思路分组、调整顺序，再到 Zotero 笔记编辑器里补充、改写和续写。</p>
+        </div>
+      </article>
+      <article>
+        <a class="frame" href="./media/views/web.webp">
+          <img src="./media/closeups/web.webp" alt="Pura 中的网页和 API 模型" width="1440" height="900" loading="lazy">
+        </a>
+        <div>
+          <h3>用你熟悉的模型继续讨论</h3>
+          <p>在 Zotero 内登录 ChatGPT、Gemini 或 DeepSeek，回答就出现在 Pura 的会话里。也能切换到你自己的 API 模型，继续追问同一组资料。</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="content" id="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">常见问题</h2>
       <div>
-        <details>
-          <summary>在哪里可以安装 Pura？</summary>
-          <p>首个公开版本正在筹备中。发布后，你可以在 <a href="https://github.com/MarSeventh/Zotero-Pura/releases">GitHub Releases</a> 获取安装包。</p>
-        </details>
-        <details>
-          <summary>使用 Pura 需要 API 密钥吗？</summary>
-          <p>使用网页联动时，登录对应网站就能对话，无需填写 API 密钥。生成大纲、批注建议和批量笔记需要配置 API 模型，语义检索还需要向量模型。部分功能需要 Pura Pro。</p>
-        </details>
-        <details>
-          <summary>Agent 修改文献前会询问我吗？</summary>
-          <p>默认会逐次询问。选择「自动批准」后，Agent 可以直接查阅和定位文献，写入前仍需确认。选择「完全访问」后，它可以直接执行支持的操作。你可以随时更改当前会话的权限。</p>
-        </details>
+        <article>
+          <h3>在哪里安装 Pura？</h3>
+          <p>首个公开版本正在筹备中。发布后，可在 <a href="https://github.com/MarSeventh/Zotero-Pura/releases">GitHub Releases</a> 下载安装包。</p>
+        </article>
+        <article>
+          <h3>需要 API 密钥吗？</h3>
+          <p>使用网页对话，只需登录相应网站。生成大纲、批注建议和批量笔记需要 API 模型，语义检索还需要向量模型。</p>
+        </article>
+        <article>
+          <h3>哪些功能需要 Pro？</h3>
+          <p>普通 API 对话和单篇 PDF 问答可以免费使用。网页对话、Agent、多篇 PDF 分析、大纲生成、智能批注等功能需要 Pura Pro。</p>
+        </article>
+        <article>
+          <h3>Agent 修改文献前会询问吗？</h3>
+          <p>默认每次操作前都会询问。「自动批准」允许直接查阅和定位文献，写入前仍需确认。「完全访问」允许直接执行支持的操作。</p>
+        </article>
       </div>
     </section>
   </main>
-  <footer class="wrap">
+
+  <footer>
     <span>Made by <a href="https://github.com/MarSeventh">MarSeventh</a></span>
-    <a href="https://github.com/MarSeventh/Zotero-Pura/issues">问题反馈</a>
-    <a href="#top">回到顶部<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3M4 9l6-6 6 6"/></svg></a>
+    <a href="https://github.com/MarSeventh/Zotero-Pura/issues">反馈</a>
+    <a href="#top">回到顶部 ↑</a>
   </footer>
+
+  <dialog id="demo" aria-label="Pura 产品演示">
+    <form method="dialog">
+      <button aria-label="关闭演示" autofocus>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </form>
+    <video controls playsinline muted preload="none" width="1920" height="1200" poster="./media/pura-poster.jpg"
+      aria-label="文献问答、多篇对比与 Agent 整理文献的实机演示">
+      <source src="./media/pura-demo.mp4" type="video/mp4">
+      <a href="./media/pura-demo.mp4">打开演示视频</a>
+    </video>
+    <nav aria-label="演示章节">
+      <button type="button" data-start="0">文献问答与引用</button>
+      <button type="button" data-start="8">多文献联合分析</button>
+      <button type="button" data-start="16">Agent 整理文献</button>
+    </nav>
+  </dialog>
 </body>
 </html>
