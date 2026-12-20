@@ -5,7 +5,7 @@
         {
           "version": "1.0.0",
           "update_link": "https://github.com/MarSeventh/Zotero-Pura/releases/download/v1.0.0/pura-1.0.0.xpi",
-          "update_hash": "sha256:33e226db6f89eab973dccbeea95da432a9b13cacc12689cbe0dc9d00df9ae5fd",
+          "update_hash": "sha256:5c508c941fe095e580319c2c64073c4ff457dba3043f33377cb83f8492f777ef",
           "applications": {
             "zotero": {
               "strict_min_version": "7.0",
