@@ -14,12 +14,12 @@
   <a href="https://pura.sanyue.de/#demo">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="./site/media/views/discovery.webp">
-      <img src="./docs/images/hero.webp" width="900" alt="观看实机演示，从筛选三篇论文到保存一份对比笔记">
+      <img src="./docs/images/hero.webp" width="900" alt="观看演示，Agent 将三篇论文归类、加上标签，再把研究方法整理成一份对比笔记">
     </picture>
   </a>
 </div>
 
-## 为课题整理一份书单
+## 按课题查找和整理文献
 
 从一篇论文出发，沿着参考文献和被引记录寻找相关研究。选好想读的论文，可以按 DOI 导入条目，查找可用的全文。
 
@@ -29,7 +29,7 @@
 
 [![Agent 列出整理方案，等待确认三篇论文的分类和标签](./site/media/closeups/agent.webp)](./site/media/views/agent.webp)
 
-## 从结论追溯到原文
+## 边读边问，随时核对原文
 
 先借助大纲理清文章的结构，再围绕正文、公式和图表提问。回答里的引用带你回到原文，值得保留的证据可以直接标在 PDF 上。
 
@@ -40,7 +40,7 @@
   <a href="./site/media/views/comparison.webp"><img src="./site/media/closeups/comparison.webp" width="49%" alt="并列比较三篇论文的研究方法和主要发现"></a>
 </p>
 
-## 把发现写回文献库
+## 把摘录和问答整理成笔记
 
 在画布上编排摘录与问答，把分散在不同论文里的证据放到同一个论点下。思路成形后，按模板保存为 Zotero 笔记，在编辑器里继续改写、翻译和续写。
 
@@ -48,11 +48,13 @@
 
 [![研究笔记与三篇论文一起保存在 Zotero 中](./site/media/closeups/note.webp)](./site/media/views/note.webp)
 
-## 按你的习惯使用 Zotero
+## 把阅读以外的事交给 Pura
+
+在对话里就能让 Agent 放大 PDF、切换深浅色，也能让它修改条目信息、给一批论文加标签。
 
 **模型由你选择。** 通过 API 接入云端或本地模型，或在 Zotero 内登录 ChatGPT、Gemini、DeepSeek，带着同一组资料继续讨论。
 
-**权限随会话保存。** 你可以要求每次操作前都询问，也可以允许 Agent 直接查阅和定位文献，写入前再确认。即使开启「完全访问」，合并重复文献等敏感操作仍需确认。
+**权限随会话保存。** 你可以允许 Agent 直接查阅论文，修改文献前再向你确认。即使开启「完全访问」，合并重复文献等敏感操作仍需确认。
 
 <p>
   <a href="./site/media/views/web.webp"><img src="./site/media/closeups/web.webp" width="49%" alt="在同一会话中选择网页或 API 模型"></a>

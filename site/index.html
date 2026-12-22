@@ -63,14 +63,14 @@
 
     <section id="features" class="chapter" aria-labelledby="library-title">
       <div class="copy">
-        <h2 id="library-title">为课题整理一份书单</h2>
-        <div class="choices" role="group" aria-label="为课题整理一份书单" hidden>
+        <h2 id="library-title">按课题查找和整理文献</h2>
+        <div class="choices" role="group" aria-label="按课题查找和整理文献" hidden>
           <button type="button" aria-pressed="true" aria-controls="agent-text agent-image">批量整理</button>
           <button type="button" aria-pressed="false" aria-controls="discovery-text discovery-image">发现文献</button>
           <button type="button" aria-pressed="false" aria-controls="projects-text projects-image">项目会话</button>
         </div>
         <div class="explanation" aria-live="polite">
-          <p id="agent-text">说出整理目标，Agent 会筛选文献，列出准备调整的分类和标签。确认后，它还能把几篇论文的研究方法写成一份对比笔记。常用规则可以留给下一批文献。</p>
+          <p id="agent-text">告诉 Agent 你在研究什么，它会从文献库里找出相关论文，按研究对象或方法分组。确认整理方案后，它就能把论文放进对应的分类，批量加上标签。</p>
           <p id="discovery-text" hidden>从库里已有的论文出发，沿着参考文献和被引记录拓展书单。选好想读的研究，就能按 DOI 导入条目，查找可用的全文。</p>
           <p id="projects-text" hidden>按课题收好讨论。换一篇论文、打开另一份笔记，仍然可以沿着原来的问题聊下去。遇到新线索，就从现有会话另开分支。</p>
         </div>
@@ -90,8 +90,8 @@
 
     <section class="chapter" aria-labelledby="reading-title">
       <div class="copy">
-        <h2 id="reading-title">从结论追溯到原文</h2>
-        <div class="choices" role="group" aria-label="从结论追溯到原文" hidden>
+        <h2 id="reading-title">边读边问，随时核对原文</h2>
+        <div class="choices" role="group" aria-label="边读边问，随时核对原文" hidden>
           <button type="button" aria-pressed="true" aria-controls="reading-text reading-image">原文问答</button>
           <button type="button" aria-pressed="false" aria-controls="outline-text outline-image">智能大纲</button>
           <button type="button" aria-pressed="false" aria-controls="annotations-text annotations-image">智能批注</button>
@@ -122,8 +122,8 @@
 
     <section class="chapter" aria-labelledby="note-title">
       <div class="copy">
-        <h2 id="note-title">把发现写回文献库</h2>
-        <div class="choices" role="group" aria-label="把发现写回文献库" hidden>
+        <h2 id="note-title">把摘录和问答整理成笔记</h2>
+        <div class="choices" role="group" aria-label="把摘录和问答整理成笔记" hidden>
           <button type="button" aria-pressed="true" aria-controls="note-text note-image">研究笔记</button>
           <button type="button" aria-pressed="false" aria-controls="writing-text writing-image">画布写作</button>
         </div>
@@ -144,14 +144,14 @@
 
     <section id="workspace" class="chapter" aria-labelledby="access-title">
       <div class="copy">
-        <h2 id="access-title">按你的习惯使用 Zotero</h2>
-        <div class="choices" role="group" aria-label="按你的习惯使用 Zotero" hidden>
+        <h2 id="access-title">把阅读以外的事交给 Pura</h2>
+        <div class="choices" role="group" aria-label="把阅读以外的事交给 Pura" hidden>
           <button type="button" aria-pressed="true" aria-controls="access-text access-image">会话权限</button>
           <button type="button" aria-pressed="false" aria-controls="web-text web-image">模型来源</button>
           <button type="button" aria-pressed="false" aria-controls="reader-text reader-image">阅读环境</button>
         </div>
         <div class="explanation" aria-live="polite">
-          <p id="access-text">决定哪些事交给 Agent，哪些事自己确认。你可以允许它直接查阅论文和切换视图，等到修改文献时再询问。权限随会话保存，随时可调。</p>
+          <p id="access-text">放大 PDF、切换深浅色、修改条目信息，都可以在对话里交给 Agent。每个会话都能单独设置权限，让它直接调整视图，修改文献前再向你确认。</p>
           <p id="web-text" hidden>通过 API 使用云端或本地模型，也可以在 Zotero 内登录 ChatGPT、Gemini 或 DeepSeek。换个模型，带着同一组资料继续讨论。</p>
           <p id="reader-text" hidden>在会话里切换 Zotero 的深浅色、调整界面字号，或为阅读器换一个主题。文献库的列和排序也可以随任务调整。</p>
         </div>
@@ -224,16 +224,16 @@
       </button>
     </form>
     <video controls playsinline muted preload="none" width="1920" height="1200" poster="./media/pura-poster.jpg"
-      aria-label="筛选论文、核对原文、整理文献与保存笔记的实机演示">
+      aria-label="查找论文、核对原文、多篇对比、整理笔记与个性化演示">
       <source src="./media/pura-demo.mp4" type="video/mp4">
       <a href="./media/pura-demo.mp4">打开演示视频</a>
     </video>
     <nav aria-label="演示章节">
       <button type="button" data-start="0">查找论文</button>
-      <button type="button" data-start="10.25">对照原文</button>
-      <button type="button" data-start="18.75">整理文献</button>
-      <button type="button" data-start="26.55">写回笔记</button>
-      <button type="button" data-start="30.85">个性化</button>
+      <button type="button" data-start="8">核对原文</button>
+      <button type="button" data-start="14.6">多篇对比</button>
+      <button type="button" data-start="22.25">整理与笔记</button>
+      <button type="button" data-start="38.25">个性化</button>
     </nav>
   </dialog>
 </body>
