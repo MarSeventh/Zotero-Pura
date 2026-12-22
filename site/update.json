@@ -3,9 +3,9 @@
     "pura@sanyueqi": {
       "updates": [
         {
-          "version": "1.0.2",
-          "update_link": "https://github.com/MarSeventh/Zotero-Pura/releases/download/v1.0.2/pura-1.0.2.xpi",
-          "update_hash": "sha256:daedc617e36f67a34aa133dad2ba39c9d73302adba710989a7f8ff303ab06447",
+          "version": "1.4.1",
+          "update_link": "https://github.com/MarSeventh/Zotero-Pura/releases/download/v1.4.1/pura-1.4.1.xpi",
+          "update_hash": "sha256:c76cee329f62dfbf391449bda94aa84909b3165f1d51ebc930a8d4393da29ecd",
           "applications": {
             "zotero": {
               "strict_min_version": "7.0",
