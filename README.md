@@ -7,7 +7,6 @@
   </p>
   <p>
     <a href="https://pura.sanyue.de/">官网</a> ·
-    <a href="https://pura.sanyue.de/#demo">分章节观看</a> ·
     <a href="https://github.com/MarSeventh/Zotero-Pura/releases/latest">下载最新版</a> ·
     <a href="https://github.com/MarSeventh/Zotero-Pura/issues">反馈</a>
   </p>
