@@ -3,7 +3,7 @@
   <h1>Pura for Zotero</h1>
   <p>
     <strong>Make Zotero Great Again!</strong><br>
-    让文献管理、阅读与写作在 Zotero 里自然衔接。
+    用 Agent 的视角和现代化的设计语言，重塑你的 Zotero。
   </p>
   <p>
     <a href="https://pura.sanyue.de/">官网</a> ·
