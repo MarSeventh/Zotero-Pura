@@ -7,17 +7,13 @@
   </p>
   <p>
     <a href="https://pura.sanyue.de/">官网</a> ·
-    <a href="https://pura.sanyue.de/#demo">▶ 观看实机演示</a> ·
+    <a href="https://pura.sanyue.de/#demo">分章节观看</a> ·
     <a href="https://github.com/MarSeventh/Zotero-Pura/releases/latest">下载最新版</a> ·
     <a href="https://github.com/MarSeventh/Zotero-Pura/issues">反馈</a>
   </p>
-  <a href="https://pura.sanyue.de/#demo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./site/media/views/discovery-dark.webp">
-      <img src="./site/media/views/discovery.webp" width="900" alt="播放 Pura 实机演示，查看如何在 Zotero 中筛选、对比和整理文献">
-    </picture>
-  </a>
 </div>
+
+https://github.com/user-attachments/assets/17b402d9-f445-4614-8694-502bb96e64bb
 
 ## 按课题查找和整理文献
 
