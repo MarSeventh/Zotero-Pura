@@ -2,7 +2,6 @@
 
 const root = document.documentElement;
 const theme = document.querySelector('#theme');
-const menu = document.querySelector('#menu');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 function setTheme(dark) {
@@ -12,24 +11,13 @@ function setTheme(dark) {
 }
 
 setTheme(root.dataset.theme === 'dark');
-theme.hidden = menu.hidden = false;
+theme.hidden = false;
 theme.addEventListener('click', () => {
   setTheme(root.dataset.theme !== 'dark');
   try {
     localStorage.setItem('pura-theme', root.dataset.theme);
   } catch {
     // Keep this choice for the current page.
-  }
-});
-
-document.addEventListener('click', event => {
-  const open = menu.contains(event.target) && menu.getAttribute('aria-expanded') === 'false';
-  menu.setAttribute('aria-expanded', String(open));
-});
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
-    menu.setAttribute('aria-expanded', 'false');
-    menu.focus();
   }
 });
 
