@@ -50,15 +50,17 @@
 
 ## 把阅读以外的事交给 Pura
 
-在对话里就能让 Agent 放大 PDF、切换深浅色，也能让它修改条目信息、给一批论文加标签。
+直接告诉 Pura 你想做什么。从调整 Zotero 的常用设置，到查找全文、重命名附件、合并重复文献，这些日常琐事都可以交给它。
+
+[![Pura 检查三篇论文的附件，补齐缺少的全文，并开启自动下载](./site/media/closeups/daily.webp)](./site/media/views/daily.webp)
+
+**权限随会话保存。** 你可以让 Agent 直接查阅文献，修改前再向你确认。即使开启「完全访问」，合并重复文献等敏感操作仍需确认。
 
 **模型由你选择。** 通过 API 接入云端或本地模型，或在 Zotero 内登录 ChatGPT、Gemini、DeepSeek，带着同一组资料继续讨论。
 
-**权限随会话保存。** 你可以允许 Agent 直接查阅论文，修改文献前再向你确认。即使开启「完全访问」，合并重复文献等敏感操作仍需确认。
-
 <p>
-  <a href="./site/media/views/web.webp"><img src="./site/media/closeups/web.webp" width="49%" alt="在同一会话中选择网页或 API 模型"></a>
   <a href="./site/media/views/access.webp"><img src="./site/media/closeups/access.webp" width="49%" alt="为当前会话选择 Agent 权限"></a>
+  <a href="./site/media/views/web.webp"><img src="./site/media/closeups/web.webp" width="49%" alt="在同一会话中选择网页或 API 模型"></a>
 </p>
 
 在深浅色之间切换，为 Pura 选一抹主题色，配上喜欢的照片或插画。

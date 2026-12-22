@@ -146,25 +146,25 @@
       <div class="copy">
         <h2 id="access-title">把阅读以外的事交给 Pura</h2>
         <div class="choices" role="group" aria-label="把阅读以外的事交给 Pura" hidden>
-          <button type="button" aria-pressed="true" aria-controls="access-text access-image">会话权限</button>
+          <button type="button" aria-pressed="true" aria-controls="daily-text daily-image">日常操作</button>
+          <button type="button" aria-pressed="false" aria-controls="access-text access-image">会话权限</button>
           <button type="button" aria-pressed="false" aria-controls="web-text web-image">模型来源</button>
-          <button type="button" aria-pressed="false" aria-controls="reader-text reader-image">阅读环境</button>
         </div>
         <div class="explanation" aria-live="polite">
-          <p id="access-text">放大 PDF、切换深浅色、修改条目信息，都可以在对话里交给 Agent。每个会话都能单独设置权限，让它直接调整视图，修改文献前再向你确认。</p>
+          <p id="daily-text">直接告诉 Pura 你想做什么。从调整 Zotero 的常用设置，到查找全文、重命名附件、合并重复文献，这些日常琐事都可以交给它。</p>
+          <p id="access-text" hidden>每个会话都能单独设置权限。你可以让 Agent 直接查阅文献，修改前再向你确认。即使开启「完全访问」，合并重复文献等敏感操作仍需确认。</p>
           <p id="web-text" hidden>通过 API 使用云端或本地模型，也可以在 Zotero 内登录 ChatGPT、Gemini 或 DeepSeek。换个模型，带着同一组资料继续讨论。</p>
-          <p id="reader-text" hidden>在会话里切换 Zotero 的深浅色、调整界面字号，或为阅读器换一个主题。文献库的列和排序也可以随任务调整。</p>
         </div>
       </div>
       <div class="illustration">
-        <a id="access-image" href="./media/views/access.webp">
+        <a id="daily-image" href="./media/views/daily.webp">
+          <img src="./media/closeups/daily.webp" width="1920" height="1200" loading="lazy" alt="Pura 检查三篇论文的附件，补齐缺少的全文，并开启自动下载">
+        </a>
+        <a id="access-image" href="./media/views/access.webp" hidden>
           <img src="./media/closeups/access.webp" width="1920" height="1200" loading="lazy" alt="当前会话的询问、自动批准和完全访问选项">
         </a>
         <a id="web-image" href="./media/views/web.webp" hidden>
           <img src="./media/closeups/web.webp" width="1440" height="900" loading="lazy" alt="同一会话中的网页和 API 模型选择器">
-        </a>
-        <a id="reader-image" href="./media/views/reading-dark.webp" hidden>
-          <img src="./media/views/reading-dark.webp" width="2240" height="1400" loading="lazy" alt="深色主题下并排显示的论文和 Pura 对话">
         </a>
       </div>
     </section>
