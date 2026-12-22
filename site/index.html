@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pura · Zotero 里的研究 Agent</title>
-  <meta name="description" content="Pura 是 Zotero 里的研究 Agent。从检索与归档，到核对原文、比较多篇研究和撰写笔记，在同一座文献库里完成。">
+  <title>Pura for Zotero · Make Zotero Great Again!</title>
+  <meta name="description" content="Pura 是一款 Zotero 插件，让文献管理、阅读与写作自然衔接。从检索论文、核对原文，到比较多篇研究、撰写笔记，都在 Zotero 里完成。">
   <link rel="icon" href="./pura.svg" type="image/svg+xml">
   <meta property="og:image" content="https://pura.sanyue.de/media/pura-poster.jpg">
   <script>
@@ -44,8 +44,8 @@
 
   <main>
     <section class="intro" aria-labelledby="headline">
-      <h1 id="headline">Zotero 里的研究 <em>Agent</em></h1>
-      <p>Pura 在文献库里找到相关论文，<span>和你一起核对原文，把发现写成笔记。</span></p>
+      <h1 id="headline" lang="en">Make Zotero <em>Great Again!</em></h1>
+      <p>让文献管理、阅读与写作<span>在 Zotero 里自然衔接。</span></p>
       <div class="actions">
         <a class="primary" href="https://github.com/MarSeventh/Zotero-Pura/releases/latest">下载 Pura</a>
         <a href="./media/pura-demo.mp4" id="watch">
@@ -58,14 +58,14 @@
           <picture>
             <source media="(max-width: 660px)" srcset="./media/closeups/discovery.webp">
             <img src="./media/views/discovery.webp" width="2400" height="1500" fetchpriority="high"
-              alt="Agent 查阅文献库，按研究对象归纳论文，同时在 Zotero 中选中对应条目">
+              alt="按研究对象归纳论文，同时在文献库中选中对应条目">
           </picture>
         </a>
         <a class="window night" href="./media/views/discovery-dark.webp">
           <picture>
             <source media="(max-width: 660px)" srcset="./media/closeups/discovery-dark.webp">
             <img src="./media/views/discovery-dark.webp" width="2400" height="1500" loading="lazy"
-              alt="深色界面下，Agent 在文献库中选出三篇论文并按研究对象归纳">
+              alt="深色界面下的文献筛选结果与研究对象对照">
           </picture>
         </a>
       </div>
@@ -80,8 +80,8 @@
           <button type="button" aria-pressed="false" aria-controls="projects-text projects-image">项目会话</button>
         </div>
         <div class="explanation" aria-live="polite">
-          <p id="agent-text">Agent 能筛选文献、补全题录、排查重复条目。批量归类和添加标签前，你可以先看整理方案。保存常用规则，下一批论文也能照此整理。</p>
-          <p id="discovery-text" hidden>让 Agent 从库里找出相关论文，再沿着参考文献和被引记录拓展书单。选好想读的研究，就能按 DOI 导入条目，查找可用的全文。</p>
+          <p id="agent-text">说出整理目标，Agent 会筛选文献，列出准备调整的分类和标签。确认后，它还能把几篇论文的研究方法写成一份对比笔记。常用规则可以留给下一批文献。</p>
+          <p id="discovery-text" hidden>从库里已有的论文出发，沿着参考文献和被引记录拓展书单。选好想读的研究，就能按 DOI 导入条目，查找可用的全文。</p>
           <p id="projects-text" hidden>按课题收好讨论。换一篇论文、打开另一份笔记，仍然可以沿着原来的问题聊下去。遇到新线索，就从现有会话另开分支。</p>
         </div>
       </div>
@@ -90,7 +90,7 @@
           <img src="./media/closeups/agent.webp" width="1920" height="1200" loading="lazy" alt="整理方案列出三篇论文、目标分类和待添加的标签">
         </a>
         <a id="discovery-image" href="./media/views/discovery.webp" hidden>
-          <img src="./media/closeups/discovery.webp" width="1920" height="1200" loading="lazy" alt="Agent 找出研究城市降温的论文，在 Zotero 中选中了三篇">
+          <img src="./media/closeups/discovery.webp" width="1920" height="1200" loading="lazy" alt="文献库中选中的三篇城市降温研究">
         </a>
         <a id="projects-image" href="./media/views/projects.webp" hidden>
           <img src="./media/closeups/projects.webp" width="1440" height="900" loading="lazy" alt="Pura 侧栏按研究项目收纳会话">
@@ -108,7 +108,7 @@
           <button type="button" aria-pressed="false" aria-controls="comparison-text comparison-image">多篇对照</button>
         </div>
         <div class="explanation" aria-live="polite">
-          <p id="reading-text">围绕正文、公式和图表提问，沿着回答里的引用回到原文。需要对照两处证据时，让 Agent 打开分屏，翻到相关页面。</p>
+          <p id="reading-text">围绕正文、公式和图表提问，沿着回答里的引用回到原文。需要对照两处证据时，打开分屏，让相关段落并排显示。</p>
           <p id="outline-text" hidden>面对没有书签的长文，先让 Pura 梳理章节层次。从大纲跳到研究方法或结果，带着问题读最相关的段落。</p>
           <p id="annotations-text" hidden>把值得保留的证据标在原文里。逐条查看批注建议，选中的内容会成为 Zotero 里的高亮和批注。</p>
           <p id="comparison-text" hidden>把几篇论文和自己的批注放在一起，比较研究对象、方法和结论。遇到不一致的结果，可以分别回到每篇论文核对。</p>
@@ -138,7 +138,7 @@
           <button type="button" aria-pressed="false" aria-controls="writing-text writing-image">画布写作</button>
         </div>
         <div class="explanation" aria-live="polite">
-          <p id="note-text">让 Agent 把比较结果写成一篇笔记，和论文放进同一个分类。后续有了新发现，还可以追加到原来的笔记里。</p>
+          <p id="note-text">把比较结果按模板写成一篇笔记，和论文放进同一个分类。有了新发现，还可以追加到原来的笔记里。</p>
           <p id="writing-text" hidden>把摘录和问答放上画布，按论点重新排列。思路成形后，存为 Zotero 笔记，再在编辑器里改写、翻译或续写。</p>
         </div>
       </div>
@@ -163,7 +163,7 @@
         <div class="explanation" aria-live="polite">
           <p id="access-text">决定哪些事交给 Agent，哪些事自己确认。你可以允许它直接查阅论文和切换视图，等到修改文献时再询问。权限随会话保存，随时可调。</p>
           <p id="web-text" hidden>通过 API 使用云端或本地模型，也可以在 Zotero 内登录 ChatGPT、Gemini 或 DeepSeek。换个模型，带着同一组资料继续讨论。</p>
-          <p id="reader-text" hidden>在会话里让 Agent 切换 Zotero 的深浅色、调整界面字号，或为阅读器换一个主题。文献库的列和排序也可以随任务调整。</p>
+          <p id="reader-text" hidden>在会话里切换 Zotero 的深浅色、调整界面字号，或为阅读器换一个主题。文献库的列和排序也可以随任务调整。</p>
         </div>
       </div>
       <div class="illustration">
@@ -227,14 +227,14 @@
     <a href="#top">回到顶部 ↑</a>
   </footer>
 
-  <dialog id="demo" aria-label="Pura 产品演示">
+  <dialog id="demo" aria-label="Pura 产品演示" autofocus>
     <form method="dialog">
-      <button aria-label="关闭演示" autofocus>
+      <button aria-label="关闭演示">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
       </button>
     </form>
     <video controls playsinline muted preload="none" width="1920" height="1200" poster="./media/pura-poster.jpg"
-      aria-label="Agent 筛选论文、核对原文、整理文献与保存笔记的实机演示">
+      aria-label="筛选论文、核对原文、整理文献与保存笔记的实机演示">
       <source src="./media/pura-demo.mp4" type="video/mp4">
       <a href="./media/pura-demo.mp4">打开演示视频</a>
     </video>

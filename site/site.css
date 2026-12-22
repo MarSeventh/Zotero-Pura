@@ -96,11 +96,11 @@ header a:hover, footer a:hover, details a:hover, summary:hover { color: var(--co
   background: radial-gradient(ellipse 66% 37% at 50% 62%, var(--halo), transparent);
 }
 h1 {
-  font-size: clamp(52px, 6.15vw, 96px);
+  font-size: clamp(42px, 6.1vw, 94px);
   line-height: 1.24;
   letter-spacing: -.047em;
 }
-h1 em { color: var(--copper); font-family: Georgia, "Times New Roman", serif; font-size: 1.12em; }
+h1 em { color: var(--copper); white-space: nowrap; }
 .intro p, #personalization p {
   margin: 20px auto 0;
   font-size: clamp(16px, 1.38vw, 21px);
@@ -272,15 +272,19 @@ details a { text-decoration: underline; text-underline-offset: 4px; }
 footer { display: flex; flex-wrap: wrap; gap: 24px; padding-block: 28px; border-top: 1px solid var(--line); align-items: center; font-size: 14px; color: var(--subtle); }
 footer span:first-child { margin-right: auto; font: italic 20px Georgia, serif; color: var(--copper); }
 
-body:has(dialog[open]) { overflow: hidden; }
+html:has(dialog[open]) { overflow: hidden; }
 dialog {
-  width: min(1120px, 94vw, calc((100dvh - 150px) * 1.6));
+  /* Leave room for the close control, chapter bar and outer margins. */
+  width: min(1120px, 94vw, calc((100dvh - 168px) * 1.6));
   max-width: none;
+  max-height: none;
+  overflow: visible;
   padding: 0;
   border: 0;
   background: transparent;
   color: var(--ink);
 }
+dialog:focus { outline: none; }
 dialog::backdrop { background: #170f09b8; backdrop-filter: blur(12px); }
 dialog form { display: flex; justify-content: flex-end; padding: 6px 6px 12px; }
 dialog form button {
@@ -293,7 +297,7 @@ dialog form button {
   border-radius: 50%;
 }
 dialog form button:focus-visible { outline-color: #fff; }
-dialog video { display: block; width: 100%; height: auto; border-radius: 18px 18px 0 0; }
+dialog video { display: block; width: 100%; height: auto; aspect-ratio: 8/5; border-radius: 18px 18px 0 0; }
 dialog nav { background: var(--paper); border-radius: 0 0 18px 18px; display: flex; justify-content: center; flex-wrap: wrap; padding: 10px; }
 dialog nav button { font-size: 14px; padding: 9px 14px; border-radius: 30px; color: var(--subtle); }
 dialog nav [aria-current="true"] { color: var(--copper); background: var(--pale); }
@@ -340,8 +344,8 @@ dialog nav button:hover { color: var(--copper); }
 }
 @media (max-width: 660px) {
   :root { --nav: 60px; }
-  h1 { max-width: 8em; margin: auto; font-size: clamp(40px, 10vw, 58px); }
-  h1 em { display: block; font-size: 1.25em; }
+  h1 { font-size: clamp(38px, 12vw, 68px); line-height: 1.12; }
+  h1 em { display: block; }
   .intro { padding-top: 40px; }
   .intro p span { display: block; }
   .intro p { line-height: 1.85; font-size: clamp(15px, 4vw, 17px); }
@@ -357,11 +361,10 @@ dialog nav button:hover { color: var(--copper); }
 }
 @media (max-width: 365px) {
   .choices { gap: 4px 10px; font-size: 13px; }
-  h1 { font-size: 35px; }
   .actions a { padding-inline: 14px; }
 }
 @media (max-height: 460px) and (orientation: landscape) {
-  dialog { width: min(78vw, (100dvh - 88px) * 1.6); overflow: visible; }
+  dialog { width: min(78vw, (100dvh - 88px) * 1.6); }
   dialog form { position: absolute; left: 100%; padding: 0 8px; }
   dialog nav { padding: 5px 1px; }
   dialog nav button { font-size: 12px; padding: 6px; }
