@@ -7,14 +7,14 @@
   </p>
   <p>
     <a href="https://pura.sanyue.de/">官网</a> ·
-    <a href="https://pura.sanyue.de/#demo">观看实机演示</a> ·
+    <a href="https://pura.sanyue.de/#demo">▶ 观看实机演示</a> ·
     <a href="https://github.com/MarSeventh/Zotero-Pura/releases/latest">下载最新版</a> ·
     <a href="https://github.com/MarSeventh/Zotero-Pura/issues">反馈</a>
   </p>
   <a href="https://pura.sanyue.de/#demo">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./site/media/views/discovery.webp">
-      <img src="./docs/images/hero.webp" width="900" alt="观看演示，Agent 将三篇论文归类、加上标签，再把研究方法整理成一份对比笔记">
+      <source media="(prefers-color-scheme: dark)" srcset="./site/media/views/discovery-dark.webp">
+      <img src="./site/media/views/discovery.webp" width="900" alt="播放 Pura 实机演示，查看如何在 Zotero 中筛选、对比和整理文献">
     </picture>
   </a>
 </div>
